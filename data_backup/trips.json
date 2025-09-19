@@ -1,0 +1,186 @@
+{
+  "Scania R High Roof | 4x2 | 650 hp | 3300 Nm | Opticruise GRSO 905R | 1290 l": [
+    {
+      "origin": "Lahti",
+      "destination": "Uppsala",
+      "weight": 5,
+      "fuel_consumed": 141.2,
+      "total_minutes": 859,
+      "distance": 388,
+      "rest_stops": 0,
+      "ferry_connections": [
+        "Naantali - Kapellskär"
+      ],
+      "start_repair_cost": null,
+      "end_repair_cost": null,
+      "notes": ""
+    }
+  ],
+  "Iveco Stralis Active Space Super | 4x2 | 560 hp | 2500 Nm | ZF 12AS2330TD | 1300 l": [
+    {
+      "origin": "Helsinki",
+      "destination": "Lahti",
+      "weight": 16,
+      "fuel_consumed": 70.9,
+      "total_minutes": 184,
+      "distance": 185,
+      "rest_stops": 0,
+      "ferry_connections": [],
+      "start_repair_cost": null,
+      "end_repair_cost": null,
+      "notes": ""
+    }
+  ],
+  "Iveco Stralis Active Space | 4x2 | 310 hp | 1300 Nm | ZF 12AS2330TD | 1300 l": [
+    {
+      "origin": "Kaunas",
+      "destination": "Stockholm",
+      "weight": 11,
+      "fuel_consumed": 278.8,
+      "total_minutes": 2163,
+      "distance": 1068,
+      "rest_stops": 1,
+      "ferry_connections": [
+        "Gdynia - Karlskrona"
+      ],
+      "start_repair_cost": 0,
+      "end_repair_cost": 1171,
+      "notes": ""
+    },
+    {
+      "origin": "Ventspils",
+      "destination": "Kaunas",
+      "weight": 16,
+      "fuel_consumed": 128.8,
+      "total_minutes": 400,
+      "distance": 421,
+      "rest_stops": 0,
+      "ferry_connections": [],
+      "start_repair_cost": 34,
+      "end_repair_cost": 110,
+      "notes": ""
+    },
+    {
+      "origin": "Gävle",
+      "destination": "Ventspils",
+      "weight": 3,
+      "fuel_consumed": 34.9,
+      "total_minutes": 671,
+      "distance": 196,
+      "rest_stops": 0,
+      "ferry_connections": [
+        "Nynäshamn - Ventspils"
+      ],
+      "start_repair_cost": 0,
+      "end_repair_cost": 33,
+      "notes": ""
+    },
+    {
+      "origin": "Helsinki",
+      "destination": "Gävle",
+      "weight": 21,
+      "fuel_consumed": 131.6,
+      "total_minutes": 941,
+      "distance": 459,
+      "rest_stops": 0,
+      "ferry_connections": [
+        "Naantali - Kapellskär"
+      ],
+      "start_repair_cost": null,
+      "end_repair_cost": null,
+      "notes": ""
+    }
+  ],
+  "Scania R 2009 Normal | 4x2 | 360 hp | 1850 Nm | Opticruise GRS 905 | 1400 l": [
+    {
+      "origin": "Seinäjoki",
+      "destination": "Skellefteå",
+      "weight": 18,
+      "fuel_consumed": 115.6,
+      "total_minutes": 569,
+      "distance": 272,
+      "rest_stops": 0,
+      "ferry_connections": [
+        "Vaasa - Holmsund"
+      ],
+      "start_repair_cost": 0,
+      "end_repair_cost": 55,
+      "notes": ""
+    },
+    {
+      "origin": "Uppsala",
+      "destination": "Seinäjoki",
+      "weight": 27,
+      "fuel_consumed": 227.3,
+      "total_minutes": 1412,
+      "distance": 649,
+      "rest_stops": 1,
+      "ferry_connections": [
+        "Holmsund - Vaasa"
+      ],
+      "start_repair_cost": 0,
+      "end_repair_cost": 131,
+      "notes": ""
+    },
+    {
+      "origin": "Razmetelevo",
+      "destination": "Uppsala",
+      "weight": 28,
+      "fuel_consumed": 597.7,
+      "total_minutes": 2133,
+      "distance": 1424,
+      "rest_stops": 1,
+      "ferry_connections": [
+        "Vaasa - Holmsund"
+      ],
+      "start_repair_cost": null,
+      "end_repair_cost": null,
+      "notes": ""
+    },
+    {
+      "origin": "Gävle",
+      "destination": "Saint Petersburg",
+      "weight": 3,
+      "fuel_consumed": 375.5,
+      "total_minutes": 2009,
+      "distance": 1323,
+      "rest_stops": 1,
+      "ferry_connections": [
+        "Holmsund - Vaasa"
+      ],
+      "start_repair_cost": 335,
+      "end_repair_cost": 1009,
+      "notes": ""
+    },
+    {
+      "origin": "Ventspils",
+      "destination": "Gävle",
+      "weight": 8,
+      "fuel_consumed": 64.0,
+      "total_minutes": 677,
+      "distance": 190,
+      "rest_stops": 0,
+      "ferry_connections": [
+        "Ventspils - Nynäshamn"
+      ],
+      "start_repair_cost": 263,
+      "end_repair_cost": 335,
+      "notes": ""
+    },
+    {
+      "origin": "Stockholm",
+      "destination": "Ventspils",
+      "weight": 9,
+      "fuel_consumed": 28.3,
+      "total_minutes": 606,
+      "distance": 80,
+      "rest_stops": 0,
+      "ferry_connections": [
+        "Nynäshamn - Ventspils"
+      ],
+      "start_repair_cost": 5,
+      "end_repair_cost": 263,
+      "notes": ""
+    }
+  ]
+}

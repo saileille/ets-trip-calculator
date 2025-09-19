@@ -1,0 +1,14 @@
+[
+  {
+    "country": "Russia",
+    "regular_price": 0.57,
+    "garage_price": null,
+    "notes": ""
+  },
+  {
+    "country": "Sweden",
+    "regular_price": 2.07,
+    "garage_price": null,
+    "notes": ""
+  }
+]

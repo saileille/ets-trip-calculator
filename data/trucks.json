@@ -1,0 +1,68 @@
+[
+  {
+    "manufacturer": "Iveco",
+    "series": "Stralis",
+    "chassis": "4x2",
+    "cabin": "Active Space Super",
+    "power": 560,
+    "torque": 2500,
+    "gearbox": "ZF 12AS2330TD",
+    "fuel_tank": 1300,
+    "notes": ""
+  },
+  {
+    "manufacturer": "Iveco",
+    "series": "Stralis",
+    "chassis": "4x2",
+    "cabin": "Active Space",
+    "power": 310,
+    "torque": 1300,
+    "gearbox": "ZF 12AS2330TD",
+    "fuel_tank": 1300,
+    "notes": ""
+  },
+  {
+    "manufacturer": "MAN",
+    "series": "TGX",
+    "chassis": "4x2",
+    "cabin": "XL",
+    "power": 320,
+    "torque": 1600,
+    "gearbox": "ZF 12AS2330TD",
+    "fuel_tank": 1250,
+    "notes": ""
+  },
+  {
+    "manufacturer": "Scania",
+    "series": "R 2009",
+    "chassis": "4x2",
+    "cabin": "Normal",
+    "power": 360,
+    "torque": 1850,
+    "gearbox": "Opticruise GRS 905",
+    "fuel_tank": 1400,
+    "notes": ""
+  },
+  {
+    "manufacturer": "Scania",
+    "series": "R",
+    "chassis": "4x2",
+    "cabin": "High Roof",
+    "power": 650,
+    "torque": 3300,
+    "gearbox": "Opticruise GRSO 905R",
+    "fuel_tank": 1290,
+    "notes": ""
+  },
+  {
+    "manufacturer": "Scania",
+    "series": "R",
+    "chassis": "4x2",
+    "cabin": "Normal Roof",
+    "power": 370,
+    "torque": 1900,
+    "gearbox": "Opticruise GRS 905",
+    "fuel_tank": 1290,
+    "notes": ""
+  }
+]

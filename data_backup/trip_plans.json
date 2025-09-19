@@ -1,0 +1,17 @@
+[
+  {
+    "navi_distance": 370,
+    "events": [
+      {
+        "distance": 82,
+        "event_type": "Ferry",
+        "ferry": "Vaasa - Holmsund",
+        "notes": ""
+      }
+    ]
+  },
+  {
+    "navi_distance": 666,
+    "events": []
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "country": "Czech Republic",
+    "regular_price": 1.49,
+    "garage_price": null,
+    "notes": ""
+  },
+  {
+    "country": "Estonia",
+    "regular_price": 1.7,
+    "garage_price": null,
+    "notes": ""
+  },
+  {
+    "country": "Finland",
+    "regular_price": 1.97,
+    "garage_price": null,
+    "notes": ""
+  },
+  {
+    "country": "France",
+    "regular_price": 1.81,
+    "garage_price": null,
+    "notes": ""
+  },
+  {
+    "country": "Germany",
+    "regular_price": 1.84,
+    "garage_price": null,
+    "notes": ""
+  },
+  {
+    "country": "Latvia",
+    "regular_price": 1.61,
+    "garage_price": null,
+    "notes": ""
+  },
+  {
+    "country": "Norway",
+    "regular_price": 1.81,
+    "garage_price": null,
+    "notes": ""
+  },
+  {
+    "country": "Poland",
+    "regular_price": 1.51,
+    "garage_price": null,
+    "notes": ""
+  },
+  {
+    "country": "Romania",
+    "regular_price": 1.48,
+    "garage_price": null,
+    "notes": ""
+  },
+  {
+    "country": "Russia",
+    "regular_price": 0.57,
+    "garage_price": null,
+    "notes": ""
+  },
+  {
+    "country": "Spain",
+    "regular_price": 1.59,
+    "garage_price": null,
+    "notes": ""
+  },
+  {
+    "country": "Sweden",
+    "regular_price": 2.07,
+    "garage_price": null,
+    "notes": ""
+  }
+]

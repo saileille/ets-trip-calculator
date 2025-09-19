@@ -1,0 +1,47 @@
+[
+  {
+    "country": "Poland",
+    "start_road": "A4/E40",
+    "start_location": "after Katowice",
+    "end_road": "A4/E40",
+    "end_location": "before Wadowice/Krakow",
+    "price": 16,
+    "notes": ""
+  },
+  {
+    "country": "France",
+    "start_road": "A6/E15",
+    "start_location": "after Lyon",
+    "end_road": "A36/E60",
+    "end_location": "before Mulhouse",
+    "price": 106,
+    "notes": ""
+  },
+  {
+    "country": "France",
+    "start_road": "E15",
+    "start_location": "after Montpellier",
+    "end_road": "A7",
+    "end_location": "near Saint-Alban-du-Rhône",
+    "price": 67,
+    "notes": ""
+  },
+  {
+    "country": "France",
+    "start_road": "E15",
+    "start_location": "near Perpignan",
+    "end_road": "E15",
+    "end_location": "near Montpellier",
+    "price": 44,
+    "notes": ""
+  },
+  {
+    "country": "Spain",
+    "start_road": "AP2",
+    "start_location": "near Zaragoza",
+    "end_road": "AP2",
+    "end_location": "near Barcelona",
+    "price": 68,
+    "notes": ""
+  }
+]

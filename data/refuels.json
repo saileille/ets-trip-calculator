@@ -1,0 +1,50 @@
+[
+  {
+    "country": "Czech Republic",
+    "litres": 722.76,
+    "price": 1080,
+    "notes": ""
+  },
+  {
+    "country": "Spain",
+    "litres": 1289.15,
+    "price": 2050,
+    "notes": ""
+  },
+  {
+    "country": "Poland",
+    "litres": 219.39,
+    "price": 331,
+    "notes": ""
+  },
+  {
+    "country": "Russia",
+    "litres": 687.78,
+    "price": 392,
+    "notes": ""
+  },
+  {
+    "country": "Latvia",
+    "litres": 436.94,
+    "price": 703,
+    "notes": ""
+  },
+  {
+    "country": "Finland",
+    "litres": 1181.07,
+    "price": 2327,
+    "notes": ""
+  },
+  {
+    "country": "Russia",
+    "litres": 219.86,
+    "price": 125,
+    "notes": ""
+  },
+  {
+    "country": "Russia",
+    "litres": 423.03,
+    "price": 241,
+    "notes": ""
+  }
+]

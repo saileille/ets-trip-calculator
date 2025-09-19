@@ -1,0 +1,298 @@
+[
+  {
+    "origin": "Burg auf Fehmarn",
+    "destination": "Gedser",
+    "distance": null,
+    "total_minutes": null,
+    "price": null,
+    "notes": ""
+  },
+  {
+    "origin": "Esbjerg",
+    "destination": "Hull",
+    "distance": 615,
+    "total_minutes": null,
+    "price": 1314,
+    "notes": ""
+  },
+  {
+    "origin": "Frederikshavn",
+    "destination": "Gothenburg",
+    "distance": null,
+    "total_minutes": null,
+    "price": null,
+    "notes": ""
+  },
+  {
+    "origin": "Gdańsk",
+    "destination": "Nynäshamn",
+    "distance": 515,
+    "total_minutes": null,
+    "price": 531,
+    "notes": ""
+  },
+  {
+    "origin": "Gdynia",
+    "destination": "Karlskrona",
+    "distance": 325,
+    "total_minutes": 630,
+    "price": 790,
+    "notes": ""
+  },
+  {
+    "origin": "Gedser",
+    "destination": "Burg auf Fehmarn",
+    "distance": 19,
+    "total_minutes": null,
+    "price": 290,
+    "notes": ""
+  },
+  {
+    "origin": "Gedser",
+    "destination": "Rostock",
+    "distance": 65,
+    "total_minutes": null,
+    "price": 404,
+    "notes": ""
+  },
+  {
+    "origin": "Gothenburg",
+    "destination": "Frederikshavn",
+    "distance": 95,
+    "total_minutes": null,
+    "price": 677,
+    "notes": ""
+  },
+  {
+    "origin": "Helsinki",
+    "destination": "Tallinn",
+    "distance": 85,
+    "total_minutes": 150,
+    "price": 430,
+    "notes": ""
+  },
+  {
+    "origin": "Hirtshals",
+    "destination": "Kristiansand",
+    "distance": 145,
+    "total_minutes": null,
+    "price": 1052,
+    "notes": ""
+  },
+  {
+    "origin": "Holmsund",
+    "destination": "Vaasa",
+    "distance": 100,
+    "total_minutes": 300,
+    "price": 180,
+    "notes": ""
+  },
+  {
+    "origin": "Kapellskär",
+    "destination": "Mariehamn",
+    "distance": 120,
+    "total_minutes": 335,
+    "price": 500,
+    "notes": ""
+  },
+  {
+    "origin": "Kapellskär",
+    "destination": "Naantali",
+    "distance": 207,
+    "total_minutes": 540,
+    "price": 1170,
+    "notes": ""
+  },
+  {
+    "origin": "Kapellskär",
+    "destination": "Paldiski",
+    "distance": 284,
+    "total_minutes": 570,
+    "price": 1270,
+    "notes": ""
+  },
+  {
+    "origin": "Karlskrona",
+    "destination": "Gdynia",
+    "distance": 325,
+    "total_minutes": null,
+    "price": 790,
+    "notes": ""
+  },
+  {
+    "origin": "Kristiansand",
+    "destination": "Hirtshals",
+    "distance": 145,
+    "total_minutes": null,
+    "price": 1052,
+    "notes": ""
+  },
+  {
+    "origin": "Naantali",
+    "destination": "Kapellskär",
+    "distance": 207,
+    "total_minutes": 540,
+    "price": 1170,
+    "notes": ""
+  },
+  {
+    "origin": "Naantali",
+    "destination": "Mariehamn",
+    "distance": 120,
+    "total_minutes": null,
+    "price": 500,
+    "notes": ""
+  },
+  {
+    "origin": "Nynäshamn",
+    "destination": "Gdańsk",
+    "distance": 515,
+    "total_minutes": null,
+    "price": 531,
+    "notes": ""
+  },
+  {
+    "origin": "Nynäshamn",
+    "destination": "Sosnovy Bor",
+    "distance": 690,
+    "total_minutes": null,
+    "price": 1500,
+    "notes": ""
+  },
+  {
+    "origin": "Nynäshamn",
+    "destination": "Ventspils",
+    "distance": 276,
+    "total_minutes": 510,
+    "price": 1110,
+    "notes": ""
+  },
+  {
+    "origin": "Nynäshamn",
+    "destination": "Visby",
+    "distance": 148,
+    "total_minutes": 195,
+    "price": 59,
+    "notes": ""
+  },
+  {
+    "origin": "Paldiski",
+    "destination": "Kapellskär",
+    "distance": 284,
+    "total_minutes": 570,
+    "price": 1270,
+    "notes": ""
+  },
+  {
+    "origin": "Pärnu",
+    "destination": "Kuressaare",
+    "distance": 7,
+    "total_minutes": null,
+    "price": 29,
+    "notes": "placeholder names"
+  },
+  {
+    "origin": "Rostock",
+    "destination": "Gedser",
+    "distance": null,
+    "total_minutes": null,
+    "price": null,
+    "notes": ""
+  },
+  {
+    "origin": "Sosnovy Bor",
+    "destination": "Nynäshamn",
+    "distance": 690,
+    "total_minutes": null,
+    "price": 1500,
+    "notes": ""
+  },
+  {
+    "origin": "Tallinn",
+    "destination": "Helsinki",
+    "distance": 85,
+    "total_minutes": null,
+    "price": 430,
+    "notes": ""
+  },
+  {
+    "origin": "Trelleborg",
+    "destination": "Świnoujście",
+    "distance": 180,
+    "total_minutes": null,
+    "price": 668,
+    "notes": ""
+  },
+  {
+    "origin": "Trondheim",
+    "destination": "Bodø",
+    "distance": 570,
+    "total_minutes": null,
+    "price": 512,
+    "notes": ""
+  },
+  {
+    "origin": "Vaasa",
+    "destination": "Holmsund",
+    "distance": 100,
+    "total_minutes": 300,
+    "price": 180,
+    "notes": ""
+  },
+  {
+    "origin": "Vardø",
+    "destination": "Longyearbyen",
+    "distance": 1117,
+    "total_minutes": null,
+    "price": 1630,
+    "notes": ""
+  },
+  {
+    "origin": "Ventspils",
+    "destination": "Nynäshamn",
+    "distance": 276,
+    "total_minutes": 510,
+    "price": 1110,
+    "notes": ""
+  },
+  {
+    "origin": "Visby",
+    "destination": "Nynäshamn",
+    "distance": 148,
+    "total_minutes": 195,
+    "price": 59,
+    "notes": ""
+  },
+  {
+    "origin": "Ystad",
+    "destination": "Rønne",
+    "distance": 66,
+    "total_minutes": null,
+    "price": 102,
+    "notes": ""
+  },
+  {
+    "origin": "Ystad",
+    "destination": "Świnoujście",
+    "distance": 170,
+    "total_minutes": null,
+    "price": 346,
+    "notes": ""
+  },
+  {
+    "origin": "Świnoujście",
+    "destination": "Trelleborg",
+    "distance": 180,
+    "total_minutes": null,
+    "price": 668,
+    "notes": ""
+  },
+  {
+    "origin": "Świnoujście",
+    "destination": "Ystad",
+    "distance": 170,
+    "total_minutes": null,
+    "price": 346,
+    "notes": ""
+  }
+]
